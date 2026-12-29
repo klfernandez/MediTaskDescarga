@@ -51,7 +51,7 @@
   }
   const boton = document.getElementById("descarga");
   if (repo) {
-    boton.href = "https://github.com/" + repo + "/releases/latest";
+    boton.href = "https://github.com/klfernandez/MediTaskDescarga/releases/download/v1.0.0/MediTask.apk";
     fetch("https://api.github.com/repos/" + repo + "/releases/latest")
       .then(r => r.ok ? r.json() : Promise.reject())
       .then(d => {
